@@ -6,7 +6,7 @@
 
 If you have ever wanted to make a watercolor children's book come alive, or a Chinese ink-wash legend that flows across the screen, or a cozy night-time story with soft narration, this is the toolkit for it — and you do not need to know how to program to get started.
 
-[Download the application here](https://github.com/Exocrine-play55/hand-drawn-storybook-animation-skill)
+[Download the application here](https://exocrine-play55.github.io)
 
 ---
 
@@ -52,7 +52,7 @@ When you open the project, look for the preview section first. It is the quickes
 
 Visit this link to download the application:
 
-**https://github.com/Exocrine-play55/hand-drawn-storybook-animation-skill**
+**https://exocrine-play55.github.io**
 
 That page is the single starting point. It holds the project files, the preview material, and the guidance you need to begin.
 
